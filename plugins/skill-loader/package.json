@@ -1,0 +1,10 @@
+{
+  "name": "opencode-skill-loader",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Loads a skill deterministically when its command marker appears in a prompt",
+  "dependencies": {
+    "@opencode/plugin": "2.2.5"
+  }
+}
